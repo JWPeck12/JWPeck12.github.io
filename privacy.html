@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Agent OS Personal</title>
+<style>
+  :root {
+    --ground: #f7f8fa; --surface: #ffffff; --ink: #14202c; --ink-soft: #4d6076;
+    --rule: #dde3ea; --accent: #2b4c8c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ground: #0f151c; --surface: #161e28; --ink: #e4ecf4; --ink-soft: #a3b4c6;
+            --rule: #2a3745; --accent: #83a8e6; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.02em; }
+  .sub { color: var(--ink-soft); margin: 0 0 2.5rem; }
+  h2 { font-size: 1.0625rem; margin: 2.25rem 0 .6rem; letter-spacing: -.01em; }
+  p, li { color: var(--ink); margin: 0 0 .85rem; }
+  ul { padding-left: 1.2rem; }
+  .box { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px;
+         padding: 1.1rem 1.3rem; margin: 1.5rem 0; }
+  .box p:last-child { margin-bottom: 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+           color: var(--ink-soft); font-size: .875rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Agent OS Personal · last updated 26 August 2026</p>
+
+  <p>
+    Agent OS Personal is a private tool built and used by one person, Joshua Peck, on his own
+    computer. It is not a product, it is not offered to anyone else, and it has no users other
+    than its author.
+  </p>
+
+  <div class="box">
+    <p>
+      <strong>In short:</strong> this application reads the author's own Gmail, Google Drive and
+      Google Sheets, read-only, and shows the results to him on his own machine. Nothing is sent
+      anywhere else. No data is stored on any server, because there is no server. Nothing is sold,
+      shared, or used for advertising or to train any model.
+    </p>
+  </div>
+
+  <h2>What it accesses</h2>
+  <p>With the author's explicit consent, and only for his own Google account, it requests:</p>
+  <ul>
+    <li><strong>Gmail, read-only</strong> (<code>gmail.readonly</code>) — to search and read his own messages.</li>
+    <li><strong>Google Drive, read-only</strong> (<code>drive.readonly</code>) — to search and read his own files.</li>
+    <li><strong>Google Sheets, read-only</strong> (<code>spreadsheets.readonly</code>) — to read tabs within his own spreadsheets.</li>
+  </ul>
+  <p>
+    These permissions are read-only. The application contains no capability to send, reply to,
+    delete, label, create, edit, share or move anything in Gmail or Drive.
+  </p>
+
+  <h2>Where the data goes</h2>
+  <p>
+    It runs entirely on the author's own computer as a local program. When it retrieves a message
+    or a file, that content is held in memory long enough to answer the question being asked and
+    is then discarded. It is not written to a database, uploaded, backed up off the machine, or
+    transmitted to any third party.
+  </p>
+  <p>
+    The only thing kept on disk is the Google authorisation token, stored in a local file so the
+    sign-in does not have to be repeated. That file never leaves the computer.
+  </p>
+
+  <h2>Limited Use</h2>
+  <div class="box">
+    <p>
+      Agent OS Personal's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+  </div>
+  <p>
+    Specifically: data obtained through Google APIs is used only to provide features directly to
+    the user who authorised it. It is not transferred to others, not used for advertising, not
+    sold, and not used to develop, improve or train generalised artificial intelligence or machine
+    learning models. No human other than the account owner reads it.
+  </p>
+
+  <h2>Sharing</h2>
+  <p>
+    None. There are no analytics, no trackers, no advertising partners, no subprocessors and no
+    third-party services receiving Google user data from this application.
+  </p>
+
+  <h2>Retention and removal</h2>
+  <p>
+    Message and file content is not retained. Authorisation can be withdrawn at any time at
+    <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>,
+    which immediately and permanently ends the application's access. Deleting the local token file
+    has the same effect on the machine itself.
+  </p>
+
+  <h2>Children</h2>
+  <p>This application is not directed at children and is not used by anyone under 18.</p>
+
+  <h2>Changes</h2>
+  <p>
+    If what the application does changes, this page will be updated and the date at the top
+    revised.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Joshua Peck — <a href="mailto:bullitt012@gmail.com">bullitt012@gmail.com</a></p>
+
+  <footer>
+    <a href="./">Home</a>
+  </footer>
+</main>
+</body>
+</html>
